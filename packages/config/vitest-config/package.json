@@ -13,8 +13,8 @@
   ],
   "dependencies": {
     "@vitejs/plugin-react": "^6.3.0",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@vitest/coverage-v8": "^5.1.2",
     "happy-dom": "21.0.4",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
