@@ -54,7 +54,7 @@
       "@vercel/cli-config>zod": "^4.6.7",
       "express>body-parser": "^2.4.0",
       "query-string>decode-uri-component": "^0.5.1",
-      "@prisma/dev>hono": "^4.13.22",
+      "@prisma/dev>hono": "^4.13.23",
       "@prisma/dev>@hono/node-server": "^1.19.19",
       "@prisma/config>effect": "^3.22.5",
       "@prisma/config>deepmerge-ts": "^8.0.2",
