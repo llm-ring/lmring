@@ -17,7 +17,7 @@ overrides:
   '@vercel/cli-config>zod': ^4.6.7
   express>body-parser: ^2.4.0
   query-string>decode-uri-component: ^0.5.1
-  '@prisma/dev>hono': ^4.13.22
+  '@prisma/dev>hono': ^4.13.23
   '@prisma/dev>@hono/node-server': ^1.19.19
   '@prisma/config>effect': ^3.22.5
   '@prisma/config>deepmerge-ts': ^8.0.2
@@ -6502,6 +6502,10 @@ packages:
     resolution: {integrity: sha512-wncKd5/40Pj8grx0RZ2fgNIicFEmVFwIHT5UFLTnphR8I6AQWFf9c2JoM6ZJ9g8y4pMzg3sNlCVNe0m2Yclg0Q==}
     engines: {node: '>=16.9.0'}
 
+  hono@4.13.23:
+    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
+    engines: {node: '>=16.9.0'}
+
   hookable@6.1.2:
     resolution: {integrity: sha512-+abwxtiEA52GCVIsQqut3S/uKTbUwYIp4Pe/vv+6py5XiXBCqMZHg6pA6Y5qhgLSEys0/cYuPbO0z1QFj5ZCmg==}
 
@@ -10548,9 +10552,9 @@ snapshots:
       pkce-challenge: 5.0.1
       zod: 4.6.7
 
-  '@hono/node-server@1.19.19(hono@4.13.22)':
+  '@hono/node-server@1.19.19(hono@4.13.23)':
     dependencies:
-      hono: 4.13.22
+      hono: 4.13.23
     optional: true
 
   '@hono/node-server@2.1.11(hono@4.13.22)':
@@ -11384,13 +11388,13 @@ snapshots:
       '@electric-sql/pglite': 0.3.15
       '@electric-sql/pglite-socket': 0.0.20(@electric-sql/pglite@0.3.15)
       '@electric-sql/pglite-tools': 0.2.20(@electric-sql/pglite@0.3.15)
-      '@hono/node-server': 1.19.19(hono@4.13.22)
+      '@hono/node-server': 1.19.19(hono@4.13.23)
       '@mrleebo/prisma-ast': 0.13.1
       '@prisma/get-platform': 7.2.0
       '@prisma/query-plan-executor': 7.2.0
       foreground-child: 3.3.1
       get-port-please: 3.2.0
-      hono: 4.13.22
+      hono: 4.13.23
       http-status-codes: 2.3.0
       pathe: 2.0.3
       proper-lockfile: 4.1.2
@@ -14822,6 +14826,9 @@ snapshots:
       hono: 4.13.22
 
   hono@4.13.22: {}
+
+  hono@4.13.23:
+    optional: true
 
   hookable@6.1.2: {}
 
