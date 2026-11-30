@@ -36,7 +36,7 @@
     "@commitlint/config-conventional": "^21.2.4",
     "husky": "^9.1.7",
     "knip": "^6.48.0",
-    "lint-staged": "^17.6.2",
+    "lint-staged": "^17.6.3",
     "turbo": "^2.11.13"
   },
   "packageManager": "pnpm@10.34.5",
@@ -54,7 +54,7 @@
       "@vercel/cli-config>zod": "^4.6.7",
       "express>body-parser": "^2.4.0",
       "query-string>decode-uri-component": "^0.5.1",
-      "@prisma/dev>hono": "^4.13.22",
+      "@prisma/dev>hono": "^4.13.23",
       "@prisma/dev>@hono/node-server": "^1.19.19",
       "@prisma/config>effect": "^3.22.5",
       "@prisma/config>deepmerge-ts": "^8.0.2",
