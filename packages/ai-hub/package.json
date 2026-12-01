@@ -31,7 +31,7 @@
     "@lmring/model-depot": "workspace:*",
     "@lmring/video-runtime": "workspace:*",
     "@openrouter/ai-sdk-provider": "^3.1.0",
-    "ai": "^7.0.185",
+    "ai": "^7.0.186",
     "zod": "^4.6.7"
   },
   "devDependencies": {
