@@ -30,14 +30,14 @@
     "prepare": "husky"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.9",
+    "@biomejs/biome": "^2.6.10",
     "@changesets/cli": "^3.1.0",
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "husky": "^9.1.7",
-    "knip": "^6.49.0",
-    "lint-staged": "^17.6.3",
-    "turbo": "^2.11.13"
+    "knip": "^6.53.0",
+    "lint-staged": "^17.7.0",
+    "turbo": "^2.11.14"
   },
   "packageManager": "pnpm@10.34.9",
   "pnpm": {
@@ -61,7 +61,8 @@
       "valibot": "^1.4.2",
       "socks>ip-address": "^10.7.7",
       "ajv>fast-uri": "^3.1.9",
-      "express>qs": "^6.16.1"
+      "express>qs": "^6.16.1",
+      "terser": "^5.51.3"
     }
   }
 }

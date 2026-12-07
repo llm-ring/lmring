@@ -32,7 +32,7 @@
     "@lmring/database": "workspace:*",
     "better-auth": "^1.7.29",
     "drizzle-orm": "^0.45.4",
-    "resend": "^6.41.0"
+    "resend": "^6.42.0"
   },
   "peerDependencies": {
     "react": "^19.3.1"
