@@ -41,7 +41,7 @@
     "@tanstack/react-table": "^9.3.1",
     "@vercel/sandbox": "^5.2.0",
     "ahooks": "^3.11.0",
-    "fflate": "^0.8.3",
+    "fflate": "^0.8.4",
     "framer-motion": "^14.14.0",
     "lucide-react": "^1.88.0",
     "motion": "^14.14.0",
