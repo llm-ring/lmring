@@ -20,7 +20,7 @@ const config = defineConfig({
   checks: {
     locations: ['us-east-1', 'eu-west-1'],
     tags: ['website'],
-    runtimeId: '2024.02',
+    runtimeId: '2025.04',
     browserChecks: {
       frequency: Frequency.EVERY_24H,
       testMatch: '**/tests/e2e/**/*.check.e2e.ts',
