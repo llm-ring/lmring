@@ -27,10 +27,10 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@better-auth/core": "^1.7.29",
-    "@better-auth/drizzle-adapter": "^1.7.29",
+    "@better-auth/core": "^1.7.30",
+    "@better-auth/drizzle-adapter": "^1.7.30",
     "@lmring/database": "workspace:*",
-    "better-auth": "^1.7.29",
+    "better-auth": "^1.7.30",
     "drizzle-orm": "^0.45.4",
     "resend": "^6.42.0"
   },
