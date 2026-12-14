@@ -76,13 +76,7 @@ export interface ArenaWorkflow {
 }
 
 export type WorkflowStreamEventType =
-  | 'ttft'
-  | 'chunk'
-  | 'reasoning'
-  | 'complete'
-  | 'error'
-  | 'heartbeat'
-  | 'video';
+  'ttft' | 'chunk' | 'reasoning' | 'complete' | 'error' | 'heartbeat' | 'video';
 
 export interface WorkflowStreamEvent {
   type: WorkflowStreamEventType;
