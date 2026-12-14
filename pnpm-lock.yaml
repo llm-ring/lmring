@@ -177,8 +177,8 @@ importers:
         version: 5.1.0(@types/react@19.3.3)(immer@11.2.14)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
     devDependencies:
       '@chromatic-com/playwright':
-        specifier: ^1.1.0
-        version: 1.1.0(@playwright/test@1.65.2)
+        specifier: ^1.1.1
+        version: 1.1.1(@playwright/test@1.65.2)
       '@lmring/biome-config':
         specifier: workspace:*
         version: link:../../packages/config/biome-config
@@ -1275,15 +1275,12 @@ packages:
   '@chevrotain/utils@10.5.0':
     resolution: {integrity: sha512-hBzuU5+JjB2cqNZyszkDHZgOSrUUT8V3dhgRl8Q9Gp6dAj/H5+KILGjbhDpc3Iy9qmqlm/akuOI2ut9VUtzJxQ==}
 
-  '@chromatic-com/playwright@1.1.0':
-    resolution: {integrity: sha512-J+4bY1z6o/gxApBDKZbEFKqYsCdl4SsD/0LRSrI70+FhEg3o7nua/25pmVm5QTxsdnhh+uTjpjYUU0SGl8ocSg==}
+  '@chromatic-com/playwright@1.1.1':
+    resolution: {integrity: sha512-3vrIifTxDNYIaf1ds+/5Ec+/7JfcAxVZM+CAkxoQ1OY7vfFWOClT3DOIxejcsnx5QNuVtR3tZSwcEDgGrGRQhQ==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
       '@playwright/test': ^1.0.0
-
-  '@chromaui/rrweb-snapshot@2.0.0-alpha.19-noAbsolute':
-    resolution: {integrity: sha512-FTsZCNv4dBR8q4UcazvxRw721r6xtsRKkC6Xo8NiEXDekA/JbVDHuWkPxxM0IvyX9Vo/yhCsYviXFrUqqeOaVQ==}
 
   '@clack/core@1.6.0':
     resolution: {integrity: sha512-4GZynIB2IIe431odxesswvWTCP6orvqd6e2b07b3VFWBQRqUqIHc/EPIZwFoKS692QBp+ooPuXKaJV8g4kXuYA==}
@@ -8151,6 +8148,9 @@ packages:
     resolution: {integrity: sha512-bpowRfGjEPe8t9R6fJIzhwmyCGAXwKvxBUsgJm+bJukwdcWmUXbMo7p22w7aYmQBPQTUMNqMV39YX0kMou3z8w==}
     engines: {node: '>= 18'}
 
+  rrweb-snapshot@2.2.2:
+    resolution: {integrity: sha512-/0w4Xzd/Tw5a80dmEmv8/YkFitJYoMOnbtmt0jCAEdZ1w0nDSw5hvf59E/oDLy+z+x+vCcT0ibI+IYWeuCHegQ==}
+
   run-applescript@7.1.0:
     resolution: {integrity: sha512-DPe5pVFaAsinSaV6QjQ6gdiedWDcRCbUuiQfQa2wmWV7+xC9bGulGI8+TdRmoFkAPaBXk8CrAbnlY2ISniJ47Q==}
     engines: {node: '>=18'}
@@ -9848,14 +9848,10 @@ snapshots:
   '@chevrotain/utils@10.5.0':
     optional: true
 
-  '@chromatic-com/playwright@1.1.0(@playwright/test@1.65.2)':
+  '@chromatic-com/playwright@1.1.1(@playwright/test@1.65.2)':
     dependencies:
-      '@chromaui/rrweb-snapshot': 2.0.0-alpha.19-noAbsolute
       '@playwright/test': 1.65.2
-
-  '@chromaui/rrweb-snapshot@2.0.0-alpha.19-noAbsolute':
-    dependencies:
-      postcss: 8.5.34
+      rrweb-snapshot: 2.2.2
 
   '@clack/core@1.6.0':
     dependencies:
@@ -16821,6 +16817,10 @@ snapshots:
       path-to-regexp: 8.4.2
     transitivePeerDependencies:
       - supports-color
+
+  rrweb-snapshot@2.2.2:
+    dependencies:
+      postcss: 8.5.34
 
   run-applescript@7.1.0: {}
 
