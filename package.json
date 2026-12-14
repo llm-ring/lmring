@@ -56,7 +56,7 @@
       "query-string>decode-uri-component": "^0.5.1",
       "@prisma/dev>hono": "^4.13.23",
       "@prisma/dev>@hono/node-server": "^1.19.19",
-      "@prisma/config>effect": "^3.22.5",
+      "@prisma/config>effect": "^3.22.6",
       "@prisma/config>deepmerge-ts": "^8.0.2",
       "valibot": "^1.4.2",
       "socks>ip-address": "^10.7.7",
