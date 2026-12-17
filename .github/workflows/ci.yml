@@ -38,6 +38,9 @@ jobs:
       - name: Lint
         run: pnpm lint
 
+      - name: Check self-hosted Compose configuration
+        run: node scripts/check-selfhost-compose.mjs
+
   typecheck:
     name: Type Check
     runs-on: ubuntu-latest

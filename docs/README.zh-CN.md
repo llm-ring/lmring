@@ -95,9 +95,18 @@ LMRing 支持自托管部署，完全掌控你的数据。
 
 **Docker Compose**（推荐）
 
+首次部署时，将 [`.env.selfhost.example`](../.env.selfhost.example) 复制为 `.env`，按文件中的说明为 `POSTGRES_PASSWORD`、`MINIO_ROOT_PASSWORD`、`BETTER_AUTH_SECRET` 和 `ENCRYPTION_KEY` 分别生成独立的随机值。
+
 ```bash
 docker compose up -d
 ```
+
+Compose 将 PostgreSQL（5432）、MinIO API（9000）和管理控制台（9001）绑定到宿主机的 `127.0.0.1`。如需浏览器直传文件，请为 MinIO API 配置应用和浏览器均可访问的 HTTPS 反向代理，并相应设置 `MINIO_ENDPOINT`、`MINIO_PORT` 和 `MINIO_USE_SSL`。
+
+**升级已有部署时**，请保留原有的 `.env` 并替换所有默认密码。
+
+- 如果沿用[已有的 PostgreSQL 数据卷](https://github.com/docker-library/docs/blob/master/postgres/README.md#environment-variables)，请在数据库中修改角色密码，并同步更新 `POSTGRES_PASSWORD`。
+- 设置 `MINIO_ROOT_PASSWORD` 并删除旧的 `MINIO_ACCESS_KEY` 和 `MINIO_SECRET_KEY` 后，应用会使用 MinIO 的 root 凭据。如果应用使用独立账号，请让这两项与该账号的密钥保持一致。
 
 **Vercel / Cloudflare**
 

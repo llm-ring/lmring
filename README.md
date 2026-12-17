@@ -97,9 +97,18 @@ LMRing supports self-hosted deployment with full data ownership.
 
 **Docker Compose** (Recommended)
 
+For a new deployment, copy [`.env.selfhost.example`](.env.selfhost.example) to `.env`. Follow the instructions in the file to generate separate random values for `POSTGRES_PASSWORD`, `MINIO_ROOT_PASSWORD`, `BETTER_AUTH_SECRET`, and `ENCRYPTION_KEY`.
+
 ```bash
 docker compose up -d
 ```
+
+Compose binds PostgreSQL (5432) and the MinIO API and console (9000, 9001) to `127.0.0.1` on the host. For direct browser uploads, configure `MINIO_ENDPOINT`, `MINIO_PORT`, and `MINIO_USE_SSL` to point to an HTTPS proxy for the MinIO API that both the app and browsers can reach.
+
+**When upgrading**, keep your `.env` and replace any default passwords.
+
+- For an [existing PostgreSQL volume](https://github.com/docker-library/docs/blob/master/postgres/README.md#environment-variables), change the role password in PostgreSQL itself and set `POSTGRES_PASSWORD` to match.
+- Set `MINIO_ROOT_PASSWORD` and remove old `MINIO_ACCESS_KEY` and `MINIO_SECRET_KEY` entries to use the root credentials. If the app uses a separate account, keep both keys in sync with that account.
 
 **Vercel / Cloudflare**
 
