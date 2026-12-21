@@ -665,8 +665,8 @@ importers:
         specifier: ^1.94.0
         version: 1.94.0(@types/react@19.3.4)(react@19.3.1)
       react-resizable-panels:
-        specifier: ^4.27.6
-        version: 4.27.6(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^4.27.7
+        version: 4.27.7(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       rehype-harden:
         specifier: ^1.1.12
         version: 1.1.12
@@ -7849,8 +7849,8 @@ packages:
       '@types/react':
         optional: true
 
-  react-resizable-panels@4.27.6:
-    resolution: {integrity: sha512-EDJa5+6wR5PexavRaAfEShP6cJlYLEuWkTQB/Zx/43Z8iRkq7RZFu/qPtgfiewvOGcMTvV/8PFB9AkMQ46e18w==}
+  react-resizable-panels@4.27.7:
+    resolution: {integrity: sha512-uFTtIfP2ikCi4e9MfSQFkIDEJFQu5QO3Bvg0p5zO4yg/JDn7NDZyaFsxOQG/DJUbaa2kBnckfSlyWxx4DNuzwA==}
     peerDependencies:
       '@types/react': ^18.2.6 || ^19.0.0
       react: ^18.0.0 || ^19.0.0
@@ -16338,7 +16338,7 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.4
 
-  react-resizable-panels@4.27.6(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-resizable-panels@4.27.7(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)

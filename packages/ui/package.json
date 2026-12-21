@@ -120,7 +120,7 @@
     "cmdk": "^1.1.1",
     "framer-motion": "^15.0.3",
     "lucide-react": "^1.94.0",
-    "react-resizable-panels": "^4.27.6",
+    "react-resizable-panels": "^4.27.7",
     "rehype-harden": "^1.1.12",
     "streamdown": "^2.8.3",
     "tailwind-merge": "^3.7.3"
