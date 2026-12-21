@@ -100,7 +100,7 @@ importers:
         version: 6.21.0(@lobehub/ui@6.31.0)(lucide-react@1.94.0(@types/react@19.3.4)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@lobehub/ui':
         specifier: ^6.31.0
-        version: 6.31.0(@lobehub/fluent-emoji@5.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@lobehub/icons@6.21.0)(@shikijs/themes@4.6.1)(@splinetool/runtime@1.12.98)(@types/mdast@4.0.4)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(mdast-util-to-markdown@2.2.6)(micromark-util-types@2.0.3)(micromark@4.0.3)(motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 6.31.0(@lobehub/fluent-emoji@5.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@lobehub/icons@6.21.0)(@shikijs/themes@4.7.0)(@splinetool/runtime@1.12.98)(@types/mdast@4.0.4)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(mdast-util-to-markdown@2.2.6)(micromark-util-types@2.0.3)(micromark@4.0.3)(motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@logtape/logtape':
         specifier: ^2.4.3
         version: 2.4.3
@@ -150,8 +150,8 @@ importers:
         specifier: ^6.0.0
         version: 6.0.0(plyr@3.8.4)(react@19.3.1)
       posthog-js:
-        specifier: ^1.467.2
-        version: 1.467.2(@types/react@19.3.4)(react@19.3.1)
+        specifier: ^1.467.3
+        version: 1.467.3(@types/react@19.3.4)(react@19.3.1)
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -165,8 +165,8 @@ importers:
         specifier: ^3.11.3
         version: 3.11.3(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react-is@19.3.0)(react@19.3.1)(redux@5.0.1)
       shiki:
-        specifier: ^4.6.1
-        version: 4.6.1
+        specifier: ^4.7.0
+        version: 4.7.0
       sonner:
         specifier: ^2.0.8
         version: 2.0.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -3069,8 +3069,8 @@ packages:
   '@posthog/browser-common@0.16.15':
     resolution: {integrity: sha512-9YrdLom/iJe2Ly/HUYnHUwXp9PX2hISZym31PoscXAqrqDWgyTJi7tqH1Ghisq9E0oH3j3/STtx934JLhiLy6A==}
 
-  '@posthog/core@1.74.0':
-    resolution: {integrity: sha512-QQpSwEfm7rV/ZLx+/u73T42FBfzGsbqH6A5KixApnWm6qFvfssSSTHq9kCM87s5FsYUw0R02NllrWsCrSqPLcQ==}
+  '@posthog/core@1.74.1':
+    resolution: {integrity: sha512-OTUJvP0UNvIKsrdlbKDswik6oH9AyyCKGbfekdvgqMrEcxrQ3NlAJopP2zyS6rfOLbE6ct8C4GNgRGVx1Dg2Fw==}
 
   '@posthog/types@1.430.2':
     resolution: {integrity: sha512-lArG9BNKELOS0nf2POs5muxeouUjc8ZkLx/Dy5dVk0dLoL5v8UygaySyGfMdTlw9GsbLRspNVw+0Ctz86rYwCA==}
@@ -4117,32 +4117,32 @@ packages:
     resolution: {integrity: sha512-94sSs7m1xTF47NmplZJI5h3cSmRyFwzX+js2QoiSBAYQtyMZmxnI9VVxfF7yBGw/PVggDD7hdhgDjjv2qgaC1Q==}
     engines: {node: '>=20.19.0 <22.0.0 || >=22.12.0 <23.0.0 || >=23.2.0'}
 
-  '@shikijs/core@4.6.1':
-    resolution: {integrity: sha512-uYEPnOiM5pR40dS6J1GpG3iL36M3VW884FTArGwI9rDqo9rYcEVyHhNHxiXVh/z0K3kcUC/m3cBVlQtzGCO/Ig==}
+  '@shikijs/core@4.7.0':
+    resolution: {integrity: sha512-LY5M40iN+rAtwBhXewR1b+GegZRdk1wz58uGd8vP1cWcP1IBrCLKA9VcbKIBquiC1lwll18crWKNZkz64ZkEUQ==}
     engines: {node: '>=20'}
 
-  '@shikijs/engine-javascript@4.6.1':
-    resolution: {integrity: sha512-d7Vncc6tOchNie/VwtPpGZwQkG3JObZssJW0Hx9/0aPYYxmYCHznV5nwr8UkYOIDqBcPgAluLQyVlvPnJCSpaQ==}
+  '@shikijs/engine-javascript@4.7.0':
+    resolution: {integrity: sha512-FTtzvVU53h7uD1p+Tf4YUtFntBhUs0PstVkliFLwaJBahymgY/zNrFvM+myYLhWgfQjJC4qbRxqxX1AOY7gs9w==}
     engines: {node: '>=20'}
 
-  '@shikijs/engine-oniguruma@4.6.1':
-    resolution: {integrity: sha512-wunjYWBE9BPCWoGzS/kKFBJ9u0sX1a9nnxngZVXqvkF4/VwYwNmeBGxGKh329jNW6Y1U1B5mNyySedWVMPIPbA==}
+  '@shikijs/engine-oniguruma@4.7.0':
+    resolution: {integrity: sha512-OFd7gZPL9q4LNJSVnLV8KsXtY73yRr4uaEdVA0mrkT0ZYldeLddm/pZJ5vX+W9cSSvSokmzcrayMrKvvfacvpA==}
     engines: {node: '>=20'}
 
-  '@shikijs/langs@4.6.1':
-    resolution: {integrity: sha512-i03/MF+GCF4BlafJuojpJEcq6oDXNSRJ3BECJbts/C+s/EZG7m/T76RVxzOZloiKgxLyEt4pmfOvXgl2fJno7Q==}
+  '@shikijs/langs@4.7.0':
+    resolution: {integrity: sha512-MS2xZT7AIt7rT2CWCPEcamTnEt/rhOWs/gXUG2ZGJaZ3zJ1pJ5WkCj9t3AahePrgqoWa3Zrz2ck3GQTaBddkXw==}
     engines: {node: '>=20'}
 
-  '@shikijs/primitive@4.6.1':
-    resolution: {integrity: sha512-iOKuil68JfiDNmdbPojpOCv0tuznlJVy2vQJv5RBrREw7mpQIedcvzMLjk+kWoHzIor80Xqq2BEv30QFnhc4fQ==}
+  '@shikijs/primitive@4.7.0':
+    resolution: {integrity: sha512-hB1iE4ewiu/2J7TPnXoFq0p2gShaFwmD8o66or4OqO5Z6Fl7L9815o6OJcyTRXom8Pz51a4VMEuVeBCkOpUyDg==}
     engines: {node: '>=20'}
 
-  '@shikijs/themes@4.6.1':
-    resolution: {integrity: sha512-o2HwYlLvvxmVug8UGrCTrMhgRhNSya393fgH5gZR2KKthhAUCmTHmUdME/qIGtSKlmWCtyoi8CCTjtpFEdTJJA==}
+  '@shikijs/themes@4.7.0':
+    resolution: {integrity: sha512-p9h0dbowWetA6MU+hmGD6MaP+cXxdeVYC6W/jXoyir6DNcd4kVg0RGiA0+fEcNeqpQMONCs0UoKhvuYCldZ4mA==}
     engines: {node: '>=20'}
 
-  '@shikijs/types@4.6.1':
-    resolution: {integrity: sha512-0YTw9HSOBrPd+z8JzPr/z5HUWd8MqDDnud3zPtovcjtn+qxdEr03eWNRIN63PFDPZHfWeDEsi1J8r15LuENaPA==}
+  '@shikijs/types@4.7.0':
+    resolution: {integrity: sha512-h5pChQb6WeJnEC6GmHArQdMTO95AO15pvBwz98Aafru6wcuik3AEC65VyIdImVEO628ctOyMQFdBkL+eHsicOg==}
     engines: {node: '>=20'}
 
   '@shikijs/vscode-textmate@10.1.0':
@@ -7608,8 +7608,8 @@ packages:
     resolution: {integrity: sha512-szNqTXEd4J7oYteLv420B2uDz1dVciUuS15aLjiJUdLma3vRpgxXJgX6cbYiAK8BfLmSwhhdnqe8xgC5Dsuy2w==}
     engines: {node: '>=18'}
 
-  posthog-js@1.467.2:
-    resolution: {integrity: sha512-Tj+dR9aSLTrCDpSsyIUCRz7u1F3N2BudjrfmVepWhaooyjbwLfjoVNFUkOdEUNWyPNP98X99/fKpC3hOFn5W5g==}
+  posthog-js@1.467.3:
+    resolution: {integrity: sha512-zE64XV3YNgP1fYL5caY4f/bW//GaGTSaCJn6rSj5RSE5OIzszriFHoAd+QNTg8AWfYgWQ0O7SGgKef66YLnFag==}
     peerDependencies:
       '@types/react': '>=16.8.0'
       react: '>=16.8.0'
@@ -8193,8 +8193,8 @@ packages:
     resolution: {integrity: sha512-PcByqNyT/38F2kDNi006HAMRJaULuBzq/FOsw3qdZvX/GA9W/jamDaRskgHjubHiftXK5sIFxLNkvrXUwcof6Q==}
     engines: {node: '>= 0.4'}
 
-  shiki@4.6.1:
-    resolution: {integrity: sha512-5DTMpgkOtBExDcBueXJZ/KcJ9CJtmrlg43cRn/5NMpAHqVfArgwFWatKpG4aJw48t3lv+/8edZ/i/ieYpzaIRA==}
+  shiki@4.7.0:
+    resolution: {integrity: sha512-qdBKhmB4e61aXnz7u+FG/JwE4qOhv6O+ebisrIxCyu0eCaH3yZGmm20lgUltIOeY+JKUPNXNs5vic2kyLwfexA==}
     engines: {node: '>=20'}
 
   side-channel-list@1.0.1:
@@ -10549,7 +10549,7 @@ snapshots:
 
   '@lobehub/icons@6.21.0(@lobehub/ui@6.31.0)(lucide-react@1.94.0(@types/react@19.3.4)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@lobehub/ui': 6.31.0(@lobehub/fluent-emoji@5.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@lobehub/icons@6.21.0)(@shikijs/themes@4.6.1)(@splinetool/runtime@1.12.98)(@types/mdast@4.0.4)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(mdast-util-to-markdown@2.2.6)(micromark-util-types@2.0.3)(micromark@4.0.3)(motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@lobehub/ui': 6.31.0(@lobehub/fluent-emoji@5.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@lobehub/icons@6.21.0)(@shikijs/themes@4.7.0)(@splinetool/runtime@1.12.98)(@types/mdast@4.0.4)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(mdast-util-to-markdown@2.2.6)(micromark-util-types@2.0.3)(micromark@4.0.3)(motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       es-toolkit: 1.54.0
       lucide-react: 1.94.0(@types/react@19.3.4)(react@19.3.1)
       polished: 4.3.1
@@ -10576,7 +10576,7 @@ snapshots:
       - '@types/react'
       - supports-color
 
-  '@lobehub/ui@6.31.0(@lobehub/fluent-emoji@5.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@lobehub/icons@6.21.0)(@shikijs/themes@4.6.1)(@splinetool/runtime@1.12.98)(@types/mdast@4.0.4)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(mdast-util-to-markdown@2.2.6)(micromark-util-types@2.0.3)(micromark@4.0.3)(motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@lobehub/ui@6.31.0(@lobehub/fluent-emoji@5.0.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@lobehub/icons@6.21.0)(@shikijs/themes@4.7.0)(@splinetool/runtime@1.12.98)(@types/mdast@4.0.4)(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(mdast-util-to-markdown@2.2.6)(micromark-util-types@2.0.3)(micromark@4.0.3)(motion@15.0.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@base-ui/react': 1.9.0(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@dnd-kit/core': 6.3.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -10592,7 +10592,7 @@ snapshots:
       '@lobehub/icons': 6.21.0(@lobehub/ui@6.31.0)(lucide-react@1.94.0(@types/react@19.3.4)(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@lobehub/streamdown': 1.4.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@mdx-js/mdx': 3.1.1
-      '@pierre/diffs': 1.7.1(@shikijs/themes@4.6.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@pierre/diffs': 1.7.1(@shikijs/themes@4.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@pierre/highlights': 0.5.2
       '@ramka/react': 0.1.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@stylexjs/stylex': 0.19.2
@@ -11164,16 +11164,16 @@ snapshots:
   '@oxc-resolver/binding-win32-x64-msvc@11.25.0':
     optional: true
 
-  '@pierre/diffs@1.7.1(@shikijs/themes@4.6.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@pierre/diffs@1.7.1(@shikijs/themes@4.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@pierre/highlights': 0.5.2
       '@pierre/patches': 0.0.1
       '@pierre/theme': 2.1.0
-      '@pierre/theming': 1.0.2(@pierre/theme@2.1.0)(@shikijs/themes@4.6.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(shiki@4.6.1)
+      '@pierre/theming': 1.0.2(@pierre/theme@2.1.0)(@shikijs/themes@4.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(shiki@4.7.0)
       diff: 9.0.0
       hast-util-to-html: 9.0.5
       lru_map: 0.4.1
-      shiki: 4.6.1
+      shiki: 4.7.0
     optionalDependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -11186,13 +11186,13 @@ snapshots:
 
   '@pierre/theme@2.1.0': {}
 
-  '@pierre/theming@1.0.2(@pierre/theme@2.1.0)(@shikijs/themes@4.6.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(shiki@4.6.1)':
+  '@pierre/theming@1.0.2(@pierre/theme@2.1.0)(@shikijs/themes@4.7.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(shiki@4.7.0)':
     optionalDependencies:
       '@pierre/theme': 2.1.0
-      '@shikijs/themes': 4.6.1
+      '@shikijs/themes': 4.7.0
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
-      shiki: 4.6.1
+      shiki: 4.7.0
 
   '@playwright/test@1.66.1':
     dependencies:
@@ -11216,7 +11216,7 @@ snapshots:
 
   '@posthog/browser-common@0.16.15':
     dependencies:
-      '@posthog/core': 1.74.0
+      '@posthog/core': 1.74.1
       '@posthog/types': 1.430.2
       dompurify: 3.5.2
       fflate: 0.4.9
@@ -11224,7 +11224,7 @@ snapshots:
     transitivePeerDependencies:
       - preact-render-to-string
 
-  '@posthog/core@1.74.0':
+  '@posthog/core@1.74.1':
     dependencies:
       '@posthog/types': 1.430.2
 
@@ -12200,40 +12200,40 @@ snapshots:
       '@sentry/core': 11.28.0
       '@sentry/server-utils': 11.28.0
 
-  '@shikijs/core@4.6.1':
+  '@shikijs/core@4.7.0':
     dependencies:
-      '@shikijs/primitive': 4.6.1
-      '@shikijs/types': 4.6.1
+      '@shikijs/primitive': 4.7.0
+      '@shikijs/types': 4.7.0
       '@shikijs/vscode-textmate': 10.1.0
       '@types/hast': 3.0.5
       hast-util-to-html: 9.0.7
 
-  '@shikijs/engine-javascript@4.6.1':
+  '@shikijs/engine-javascript@4.7.0':
     dependencies:
-      '@shikijs/types': 4.6.1
+      '@shikijs/types': 4.7.0
       '@shikijs/vscode-textmate': 10.1.0
       oniguruma-to-es: 4.3.6
 
-  '@shikijs/engine-oniguruma@4.6.1':
+  '@shikijs/engine-oniguruma@4.7.0':
     dependencies:
-      '@shikijs/types': 4.6.1
+      '@shikijs/types': 4.7.0
       '@shikijs/vscode-textmate': 10.1.0
 
-  '@shikijs/langs@4.6.1':
+  '@shikijs/langs@4.7.0':
     dependencies:
-      '@shikijs/types': 4.6.1
+      '@shikijs/types': 4.7.0
 
-  '@shikijs/primitive@4.6.1':
+  '@shikijs/primitive@4.7.0':
     dependencies:
-      '@shikijs/types': 4.6.1
+      '@shikijs/types': 4.7.0
       '@shikijs/vscode-textmate': 10.1.0
       '@types/hast': 3.0.5
 
-  '@shikijs/themes@4.6.1':
+  '@shikijs/themes@4.7.0':
     dependencies:
-      '@shikijs/types': 4.6.1
+      '@shikijs/types': 4.7.0
 
-  '@shikijs/types@4.6.1':
+  '@shikijs/types@4.7.0':
     dependencies:
       '@shikijs/vscode-textmate': 10.1.0
       '@types/hast': 3.0.5
@@ -16111,10 +16111,10 @@ snapshots:
 
   postgres@4.3.0: {}
 
-  posthog-js@1.467.2(@types/react@19.3.4)(react@19.3.1):
+  posthog-js@1.467.3(@types/react@19.3.4)(react@19.3.1):
     dependencies:
       '@posthog/browser-common': 0.16.15
-      '@posthog/core': 1.74.0
+      '@posthog/core': 1.74.1
       '@posthog/types': 1.430.2
       core-js: 3.52.0
       dompurify: 3.5.2
@@ -16834,14 +16834,14 @@ snapshots:
 
   shell-quote@1.12.0: {}
 
-  shiki@4.6.1:
+  shiki@4.7.0:
     dependencies:
-      '@shikijs/core': 4.6.1
-      '@shikijs/engine-javascript': 4.6.1
-      '@shikijs/engine-oniguruma': 4.6.1
-      '@shikijs/langs': 4.6.1
-      '@shikijs/themes': 4.6.1
-      '@shikijs/types': 4.6.1
+      '@shikijs/core': 4.7.0
+      '@shikijs/engine-javascript': 4.7.0
+      '@shikijs/engine-oniguruma': 4.7.0
+      '@shikijs/langs': 4.7.0
+      '@shikijs/themes': 4.7.0
+      '@shikijs/types': 4.7.0
       '@shikijs/vscode-textmate': 10.1.0
       '@types/hast': 3.0.5
 
