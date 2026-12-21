@@ -7,9 +7,11 @@
 import { createClient } from '@lmring/auth/client';
 import { getAuthBaseUrl } from '@/utils/Helpers';
 
-export const authClient = createClient({
+type AuthClient = ReturnType<typeof createClient>;
+
+export const authClient: AuthClient = createClient({
   baseURL: getAuthBaseUrl(),
 });
 
 // Export useSession hook from the auth client instance
-export const { useSession } = authClient;
+export const useSession: AuthClient['useSession'] = authClient.useSession;
