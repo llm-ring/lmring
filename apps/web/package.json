@@ -64,7 +64,7 @@
     "@lmring/biome-config": "workspace:*",
     "@lmring/tailwind-config": "workspace:*",
     "@lmring/typescript-config": "workspace:*",
-    "@next/bundle-analyzer": "16.5.1",
+    "@next/bundle-analyzer": "16.5.3",
     "@playwright/test": "^1.66.0",
     "@spotlightjs/spotlight": "^4.12.2",
     "@tailwindcss/postcss": "^4.3.5",
