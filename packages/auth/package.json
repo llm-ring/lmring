@@ -27,12 +27,12 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@better-auth/core": "^1.7.30",
-    "@better-auth/drizzle-adapter": "^1.7.30",
+    "@better-auth/core": "^1.7.31",
+    "@better-auth/drizzle-adapter": "^1.7.31",
     "@lmring/database": "workspace:*",
-    "better-auth": "^1.7.30",
+    "better-auth": "^1.7.31",
     "drizzle-orm": "^0.45.4",
-    "resend": "^6.44.0"
+    "resend": "^6.50.0"
   },
   "peerDependencies": {
     "react": "^19.3.1"

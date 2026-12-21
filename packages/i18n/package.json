@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "i18next": "^27.2.16",
-    "react-i18next": "^18.0.3"
+    "react-i18next": "^18.0.4"
   },
   "peerDependencies": {
     "react": "^19.3.1"
