@@ -2,6 +2,7 @@
  * Better-Auth instance for the application
  */
 
+import type { Auth } from '@lmring/auth';
 import { createAuth } from '@lmring/auth';
 import { env } from '@lmring/env';
 import { getAuthBaseUrl } from '@/utils/Helpers';
@@ -43,7 +44,7 @@ const globalForAuth = globalThis as unknown as {
   auth: ReturnType<typeof createAuthInstance> | undefined;
 };
 
-export const auth = globalForAuth.auth ?? createAuthInstance();
+export const auth: Auth = globalForAuth.auth ?? createAuthInstance();
 
 if (process.env.NODE_ENV !== 'production') {
   globalForAuth.auth = auth;
