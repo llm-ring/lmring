@@ -35,9 +35,9 @@
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "husky": "^9.1.7",
-    "knip": "^6.56.0",
-    "lint-staged": "^17.7.0",
-    "turbo": "^2.11.14"
+    "knip": "^6.57.0",
+    "lint-staged": "^17.7.1",
+    "turbo": "^2.11.17"
   },
   "packageManager": "pnpm@10.34.9",
   "pnpm": {

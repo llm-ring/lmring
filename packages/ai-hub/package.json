@@ -19,19 +19,19 @@
     "./models": "./src/providers/models.ts"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "^4.0.120",
-    "@ai-sdk/azure": "^4.0.142",
-    "@ai-sdk/deepseek": "^3.0.98",
-    "@ai-sdk/google-vertex": "^5.0.161",
-    "@ai-sdk/mistral": "^4.0.99",
-    "@ai-sdk/openai": "^4.0.134",
-    "@ai-sdk/openai-compatible": "^3.0.105",
-    "@ai-sdk/provider": "^4.0.40",
-    "@ai-sdk/xai": "^5.0.62",
+    "@ai-sdk/anthropic": "^4.0.126",
+    "@ai-sdk/azure": "^4.0.150",
+    "@ai-sdk/deepseek": "^3.0.103",
+    "@ai-sdk/google-vertex": "^5.0.170",
+    "@ai-sdk/mistral": "^4.0.105",
+    "@ai-sdk/openai": "^4.0.142",
+    "@ai-sdk/openai-compatible": "^3.0.110",
+    "@ai-sdk/provider": "^4.0.43",
+    "@ai-sdk/xai": "^5.0.68",
     "@lmring/model-depot": "workspace:*",
     "@lmring/video-runtime": "workspace:*",
     "@openrouter/ai-sdk-provider": "^3.1.0",
-    "ai": "^7.1.5",
+    "ai": "^7.1.16",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -39,7 +39,7 @@
     "@lmring/vitest-config": "workspace:*",
     "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   }
 }

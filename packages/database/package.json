@@ -26,7 +26,7 @@
     "@types/pg": "^8.23.1",
     "@vitest/coverage-v8": "^5.1.2",
     "drizzle-kit": "^0.31.11",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   }
 }
